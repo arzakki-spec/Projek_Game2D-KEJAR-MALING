@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+        <g id="sultan-run2">
+          <g transform="translate(14, 44) rotate(6)">
+            <rect x="0" y="0" width="26" height="20" rx="3" fill="#FACC15" stroke="#18181B" stroke-width="2.5"/>
+            <rect x="9" y="-5" width="8" height="5" fill="none" stroke="#18181B" stroke-width="2.5"/>
+            <text x="13" y="14" font-family="sans-serif" font-weight="900" font-size="10" fill="#18181B" text-anchor="middle">$</text>
+          </g>
+          <path d="M52,46 L36,48" stroke="#18181B" stroke-width="8" stroke-linecap="round"/>
+          <path d="M60,72 L68,84 L76,96" stroke="#18181B" stroke-width="11" stroke-linecap="round"/>
+          <path d="M72,94 L86,97 L84,105 L70,102 Z" fill="#78350F" stroke="#18181B" stroke-width="2"/>
+          <path d="M48,44 L70,46 L66,74 L46,72 Z" fill="#18181B" stroke="#18181B" stroke-width="3"/>
+          <polygon points="54,45 64,45 59,64" fill="#FFFFFF"/>
+          <polygon points="58,46 60,46 61,60 59,63 57,60" fill="#E11D48"/>
+          <path d="M52,72 L48,84 L44,98" stroke="#18181B" stroke-width="11" stroke-linecap="round"/>
+          <path d="M38,96 L52,98 L50,106 L36,104 Z" fill="#78350F" stroke="#18181B" stroke-width="2"/>
+          <path d="M64,50 L74,58 L78,66" stroke="#18181B" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="79" cy="68" r="4.5" fill="#FDBA74" stroke="#18181B" stroke-width="2"/>
+          <circle cx="62" cy="28" r="13" fill="#FDBA74" stroke="#18181B" stroke-width="3"/>
+          <path d="M49,23 C49,11 73,10 75,21 Q65,16 50,23 Z" fill="#18181B"/>
+          <rect x="53" y="23" width="21" height="7" rx="2" fill="#18181B"/>
+          <path d="M60,34 Q66,38 70,33" stroke="#18181B" stroke-width="2" fill="none"/>
+        </g></svg>

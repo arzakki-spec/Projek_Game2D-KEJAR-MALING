@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 130" width="100%" height="100%">
+      <!-- Sorot Senter Kuning Tegas Ke Depan -->
+      <polygon points="90,64 130,35 130,95 90,70" fill="#FEF08A" opacity="0.65"/>
+
+      <!-- Badan & Gerakan Lari Hansip -->
+      <g id="hansip">
+        <!-- Tangan Kiri Bawa Pentungan Kayu -->
+        <path d="M46,54 L28,42 L16,28" stroke="#0F172A" stroke-width="9" stroke-linecap="round"/>
+        <path d="M46,54 L28,42 L16,28" stroke="#92400E" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="30" cy="44" r="5" fill="#78350F" stroke="#0F172A" stroke-width="2"/>
+
+        <!-- Kaki Kiri -->
+        <path d="M50,82 L36,96 L22,112" stroke="#0F172A" stroke-width="12" stroke-linecap="round"/>
+        <path d="M50,82 L36,96 L22,112" stroke="#166534" stroke-width="8" stroke-linecap="round"/>
+        <!-- Sepatu Boots Hitam -->
+        <path d="M16,110 L30,112 L28,122 L12,120 Z" fill="#18181B" stroke="#0F172A" stroke-width="2.5"/>
+
+        <!-- Kaki Kanan -->
+        <path d="M60,82 L76,94 L90,108" stroke="#0F172A" stroke-width="12" stroke-linecap="round"/>
+        <path d="M60,82 L76,94 L90,108" stroke="#15803D" stroke-width="8" stroke-linecap="round"/>
+        <path d="M86,106 L102,110 L100,120 L84,116 Z" fill="#18181B" stroke="#0F172A" stroke-width="2.5"/>
+
+        <!-- Seragam Hijau Linmas Hansip -->
+        <path d="M44,48 L72,50 L68,84 L42,82 Z" fill="#16A34A" stroke="#0F172A" stroke-width="3"/>
+        <rect x="42" y="78" width="27" height="7" fill="#18181B" stroke="#0F172A" stroke-width="1.5"/>
+        <rect x="52" y="77" width="8" height="9" fill="#FACC15" stroke="#0F172A" stroke-width="1.5"/>
+
+        <!-- Tangan Kanan Megang Senter Sorot -->
+        <path d="M66,54 L82,62 L88,66" stroke="#0F172A" stroke-width="9" stroke-linecap="round"/>
+        <!-- Senter Hitam Logam -->
+        <rect x="82" y="60" width="18" height="10" rx="2" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+        <polygon points="98,56 104,54 104,76 98,74" fill="#64748B" stroke="#0F172A" stroke-width="2"/>
+        <ellipse cx="104" cy="65" rx="3" ry="10" fill="#FFFFFF"/>
+
+        <!-- Kepala & Topi Linmas Hansip -->
+        <circle cx="60" cy="30" r="13" fill="#FDBA74" stroke="#0F172A" stroke-width="3"/>
+        <!-- Kumis Tebal Khas Satpam / Hansip Indonesia -->
+        <path d="M52,34 Q60,32 68,34" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="60" cy="38" rx="4" ry="3.5" fill="#7F1D1D" stroke="#0F172A" stroke-width="1.5"/>
+        <!-- Peluit di Mulut -->
+        <rect x="63" y="36" width="9" height="4" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
+        <circle cx="73" cy="38" r="3" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
+
+        <!-- Topi Dinas Hansip Hijau -->
+        <path d="M46,24 C46,11 74,9 74,24 Z" fill="#15803D" stroke="#0F172A" stroke-width="3"/>
+        <polygon points="56,22 84,24 74,27 48,27" fill="#14532D" stroke="#0F172A" stroke-width="1.5"/>
+        <polygon points="60,15 63,19 60,22 57,19" fill="#FACC15" stroke="#0F172A" stroke-width="1.5"/>
+
+        <!-- Tulisan PRIIIT! Kartun -->
+        <text x="82" y="30" font-family="'Bungee', sans-serif" font-weight="900" font-size="11" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5">PRIIIT!!</text>
+      </g>
+    </svg>

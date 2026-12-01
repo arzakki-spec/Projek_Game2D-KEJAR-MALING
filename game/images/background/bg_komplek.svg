@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%" preserveAspectRatio="none">
+      <!-- 1. LANGIT MALAM KOMPLEK (Solid Navy Midnight) -->
+      <rect x="0" y="0" width="1920" height="840" fill="#0F172A"/>
+
+      <!-- BINTANG-BINTANG PIXEL / RETRO 2D -->
+      <g fill="#F8FAFC">
+        <rect x="120" y="80" width="4" height="4"/>
+        <rect x="260" y="140" width="6" height="6"/>
+        <rect x="420" y="70" width="4" height="4"/>
+        <rect x="580" y="120" width="5" height="5"/>
+        <rect x="760" y="90" width="6" height="6"/>
+        <rect x="940" y="150" width="4" height="4"/>
+        <rect x="1120" y="75" width="5" height="5"/>
+        <rect x="1300" y="130" width="4" height="4"/>
+        <rect x="1520" y="85" width="6" height="6"/>
+        <rect x="1740" y="140" width="4" height="4"/>
+        <rect x="1860" y="60" width="5" height="5"/>
+      </g>
+
+      <!-- BULAN PURNAMA KARTUN DENGAN CRATER -->
+      <g transform="translate(1420, 150)">
+        <circle cx="0" cy="0" r="60" fill="#FEF08A" stroke="#CA8A04" stroke-width="4"/>
+        <circle cx="-16" cy="-12" r="10" fill="#FDE047"/>
+        <circle cx="16" cy="18" r="12" fill="#FDE047"/>
+        <circle cx="20" cy="-16" r="7" fill="#FDE047"/>
+      </g>
+
+      <!-- 2. SILUET ATAP PERUMAHAN JAUH (Dark Blue Silhouette) -->
+      <path d="M0,640 
+               L80,590 L160,590 L220,640 
+               L280,570 L380,570 L440,640 
+               L520,600 L620,600 L680,640 
+               L760,560 L860,560 L920,640 
+               L1000,580 L1100,580 L1160,640 
+               L1240,560 L1360,560 L1420,640 
+               L1500,590 L1600,590 L1660,640 
+               L1740,570 L1840,570 L1900,640 
+               L1920,640 L1920,840 L0,840 Z" fill="#1E293B"/>
+
+      <!-- ANTENA TV JADUL INDONESIA DI ATAP -->
+      <g stroke="#334155" stroke-width="3">
+        <line x1="330" y1="570" x2="330" y2="490"/>
+        <line x1="310" y1="510" x2="350" y2="510"/>
+        <line x1="315" y1="530" x2="345" y2="530"/>
+
+        <line x1="1050" y1="580" x2="1050" y2="500"/>
+        <line x1="1030" y1="520" x2="1070" y2="520"/>
+        <line x1="1035" y1="540" x2="1065" y2="540"/>
+      </g>
+
+      <!-- 3. RUMAH-RUMAH KOMPLEK (CEL-SHADED DENGAN OUTLINE TEGAS) -->
+      
+      <!-- RUMAH 1: RUMAH GENTENG TANAH LIAT KLASIK (x: 40 - 480) -->
+      <g id="house1">
+        <!-- Tembok Rumah Warna Krem Pastel -->
+        <rect x="60" y="540" width="380" height="300" fill="#CBD5E1" stroke="#0F172A" stroke-width="4"/>
+        <!-- Atap Genteng Merah Bata Segitiga -->
+        <polygon points="30,540 250,420 470,540" fill="#DC2626" stroke="#0F172A" stroke-width="5"/>
+        <polygon points="50,540 250,420 230,540" fill="#B91C1C"/> <!-- Bayangan Atap -->
+
+        <!-- Jendela Hangat Menyala Kuning -->
+        <rect x="90" y="580" width="90" height="90" rx="4" fill="#FDE047" stroke="#0F172A" stroke-width="4"/>
+        <line x1="135" y1="580" x2="135" y2="670" stroke="#0F172A" stroke-width="4"/>
+        <line x1="90" y1="625" x2="180" y2="625" stroke="#0F172A" stroke-width="4"/>
+
+        <!-- Pintu Rumah Kayu Cokelat -->
+        <rect x="250" y="650" width="70" height="190" fill="#92400E" stroke="#0F172A" stroke-width="4"/>
+        <circle cx="262" cy="745" r="4" fill="#FACC15" stroke="#0F172A" stroke-width="2"/>
+
+        <!-- Lampu Teras Menyala -->
+        <circle cx="285" cy="630" r="12" fill="#FEF08A" stroke="#0F172A" stroke-width="3"/>
+
+        <!-- Jendela Samping -->
+        <rect x="350" y="670" width="60" height="80" rx="3" fill="#FDE047" stroke="#0F172A" stroke-width="4"/>
+        <line x1="380" y1="670" x2="380" y2="750" stroke="#0F172A" stroke-width="3"/>
+      </g>
+
+      <!-- POHON MANGGA PEKARANGAN (x: 480 - 600) -->
+      <g id="mangoTree">
+        <!-- Batang Kayu Cokelat -->
+        <path d="M540,840 Q530,710 510,660" stroke="#78350F" stroke-width="24" stroke-linecap="round" fill="none"/>
+        <path d="M540,840 Q530,710 510,660" stroke="#0F172A" stroke-width="32" stroke-linecap="round" fill="none" style="stroke-dasharray:none;"/>
+        <path d="M540,840 Q530,710 510,660" stroke="#78350F" stroke-width="24" stroke-linecap="round" fill="none"/>
+        <!-- Rimbun Daun Hijau -->
+        <circle cx="470" cy="590" r="60" fill="#15803D" stroke="#0F172A" stroke-width="4"/>
+        <circle cx="530" cy="560" r="70" fill="#16A34A" stroke="#0F172A" stroke-width="4"/>
+        <circle cx="580" cy="610" r="55" fill="#15803D" stroke="#0F172A" stroke-width="4"/>
+        <!-- Mangga Menggantung -->
+        <ellipse cx="500" cy="610" rx="6" ry="9" fill="#FACC15" stroke="#0F172A" stroke-width="2"/>
+        <ellipse cx="560" cy="630" rx="6" ry="9" fill="#EA580C" stroke="#0F172A" stroke-width="2"/>
+      </g>
+
+      <!-- RUMAH 2: RUMAH MINIMALIS MODERN KOMPLEK (x: 640 - 1040) -->
+      <g id="house2">
+        <rect x="660" y="520" width="370" height="320" fill="#E2E8F0" stroke="#0F172A" stroke-width="4"/>
+        <!-- Atap Miring Modern Oranye -->
+        <polygon points="630,520 1060,440 1060,520" fill="#EA580C" stroke="#0F172A" stroke-width="5"/>
+        <!-- Balkon Lantai 2 -->
+        <rect x="710" y="550" width="110" height="80" fill="#FDE047" stroke="#0F172A" stroke-width="4"/>
+        <line x1="765" y1="550" x2="765" y2="630" stroke="#0F172A" stroke-width="4"/>
+        <line x1="710" y1="590" x2="820" y2="590" stroke="#0F172A" stroke-width="4"/>
+
+        <!-- Garasi Mobil / Pintu Besi -->
+        <rect x="880" y="650" width="120" height="190" fill="#475569" stroke="#0F172A" stroke-width="4"/>
+        <line x1="880" y1="690" x2="1000" y2="690" stroke="#1E293B" stroke-width="3"/>
+        <line x1="880" y1="730" x2="1000" y2="730" stroke="#1E293B" stroke-width="3"/>
+        <line x1="880" y1="770" x2="1000" y2="770" stroke="#1E293B" stroke-width="3"/>
+        <line x1="880" y1="810" x2="1000" y2="810" stroke="#1E293B" stroke-width="3"/>
+
+        <!-- Pintu Masuk -->
+        <rect x="720" y="670" width="60" height="170" fill="#78350F" stroke="#0F172A" stroke-width="4"/>
+        <!-- Nomor Rumah -->
+        <rect x="800" y="680" width="30" height="20" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+        <text x="815" y="695" font-family="'Inter', sans-serif" font-weight="900" font-size="12" fill="#0F172A" text-anchor="middle">A-7</text>
+      </g>
+
+      <!-- POS RONDA / POS KAMLING RT (x: 1100 - 1380) - Super Khas Indonesia! -->
+      <g id="posRonda">
+        <!-- Tiang Pos Ronda Kayu -->
+        <rect x="1130" y="620" width="18" height="220" fill="#78350F" stroke="#0F172A" stroke-width="4"/>
+        <rect x="1330" y="620" width="18" height="220" fill="#78350F" stroke="#0F172A" stroke-width="4"/>
+        <!-- Atap Pos Ronda Segitiga Hijau -->
+        <polygon points="1090,620 1240,510 1390,620" fill="#15803D" stroke="#0F172A" stroke-width="5"/>
+        <!-- Bale-bale Pos Ronda Tempat Duduk Warga -->
+        <rect x="1110" y="740" width="260" height="25" fill="#B45309" stroke="#0F172A" stroke-width="4"/>
+
+        <!-- Kentongan Pos Ronda Kayu Tergantung! -->
+        <rect x="1230" y="625" width="22" height="55" rx="6" fill="#FBBF24" stroke="#0F172A" stroke-width="3"/>
+        <line x1="1241" y1="635" x2="1241" y2="670" stroke="#78350F" stroke-width="4"/>
+        <!-- Pemukul Kentongan -->
+        <rect x="1225" y="660" width="32" height="6" rx="2" fill="#78350F" stroke="#0F172A" stroke-width="2"/>
+
+        <!-- Papan Nama Pos Kamling RT -->
+        <rect x="1165" y="690" width="150" height="35" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+        <text x="1240" y="714" font-family="'Bungee', Impact, sans-serif" font-weight="900" font-size="13" fill="#DC2626" text-anchor="middle">POS RONDA RT 05</text>
+      </g>
+
+      <!-- RUMAH 3 (x: 1440 - 1880): Rumah Tingkat Klasik Komplek -->
+      <g id="house3">
+        <rect x="1470" y="500" width="390" height="340" fill="#94A3B8" stroke="#0F172A" stroke-width="4"/>
+        <polygon points="1440,500 1665,410 1890,500" fill="#B91C1C" stroke="#0F172A" stroke-width="5"/>
+
+        <!-- Jendela Tingkat -->
+        <rect x="1510" y="540" width="80" height="70" fill="#FDE047" stroke="#0F172A" stroke-width="4"/>
+        <line x1="1550" y1="540" x2="1550" y2="610" stroke="#0F172A" stroke-width="3"/>
+
+        <rect x="1740" y="540" width="80" height="70" fill="#FDE047" stroke="#0F172A" stroke-width="4"/>
+        <line x1="1780" y1="540" x2="1780" y2="610" stroke="#0F172A" stroke-width="3"/>
+
+        <!-- Pagar Besi Teralis Depan Rumah -->
+        <g stroke="#0F172A" stroke-width="3">
+          <line x1="1450" y1="780" x2="1880" y2="780"/>
+          <line x1="1470" y1="750" x2="1470" y2="840"/>
+          <line x1="1510" y1="750" x2="1510" y2="840"/>
+          <line x1="1550" y1="750" x2="1550" y2="840"/>
+          <line x1="1590" y1="750" x2="1590" y2="840"/>
+          <line x1="1630" y1="750" x2="1630" y2="840"/>
+          <line x1="1670" y1="750" x2="1670" y2="840"/>
+          <line x1="1710" y1="750" x2="1710" y2="840"/>
+          <line x1="1750" y1="750" x2="1750" y2="840"/>
+          <line x1="1790" y1="750" x2="1790" y2="840"/>
+          <line x1="1830" y1="750" x2="1830" y2="840"/>
+        </g>
+      </g>
+
+      <!-- 4. TIANG LISTRIK PLN BETON & KABEL LISTRIK (Seamless Connecting x=0 to x=1920) -->
+      <!-- Tiang 1 di x=520, Tiang 2 di x=1540 -->
+      <g id="plnPoles">
+        <!-- Tiang 1 -->
+        <rect x="510" y="300" width="22" height="540" fill="#64748B" stroke="#0F172A" stroke-width="4"/>
+        <rect x="470" y="320" width="102" height="14" fill="#334155" stroke="#0F172A" stroke-width="3"/>
+        <rect x="480" y="305" width="10" height="15" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+        <rect x="516" y="305" width="10" height="15" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+        <rect x="552" y="305" width="10" height="15" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+
+        <!-- Tiang 2 -->
+        <rect x="1530" y="300" width="22" height="540" fill="#64748B" stroke="#0F172A" stroke-width="4"/>
+        <rect x="1490" y="320" width="102" height="14" fill="#334155" stroke="#0F172A" stroke-width="3"/>
+        <rect x="1500" y="305" width="10" height="15" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+        <rect x="1536" y="305" width="10" height="15" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+        <rect x="1572" y="305" width="10" height="15" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+
+        <!-- Kabel Listrik Seamless Melengkung Antar Tiang -->
+        <path d="M0,370 Q250,440 485,315" stroke="#0F172A" stroke-width="4" fill="none"/>
+        <path d="M0,400 Q250,475 521,315" stroke="#0F172A" stroke-width="4" fill="none"/>
+
+        <path d="M521,315 Q1020,450 1505,315" stroke="#0F172A" stroke-width="4" fill="none"/>
+        <path d="M557,315 Q1020,485 1541,315" stroke="#0F172A" stroke-width="4" fill="none"/>
+
+        <path d="M1541,315 Q1730,440 1920,370" stroke="#0F172A" stroke-width="4" fill="none"/>
+        <path d="M1577,315 Q1730,475 1920,400" stroke="#0F172A" stroke-width="4" fill="none"/>
+      </g>
+
+      <!-- 5. LAMPU JALAN KOMPLEK (STREET LIGHTS) -->
+      <!-- Lampu 1 di x=300, Lampu 2 di x=1050 -->
+      <g id="streetLamps">
+        <path d="M290,840 L290,520 Q290,470 330,470 L360,470" stroke="#1E293B" stroke-width="10" fill="none"/>
+        <circle cx="360" cy="480" r="14" fill="#FEF08A" stroke="#0F172A" stroke-width="3"/>
+
+        <path d="M1050,840 L1050,520 Q1050,470 1090,470 L1120,470" stroke="#1E293B" stroke-width="10" fill="none"/>
+        <circle cx="1120" cy="480" r="14" fill="#FEF08A" stroke="#0F172A" stroke-width="3"/>
+      </g>
+
+      <!-- 6. TROTOAR PAVING BLOCK KOMPLEK (y: 840 - 880) -->
+      <rect x="0" y="840" width="1920" height="40" fill="#64748B" stroke="#0F172A" stroke-width="3"/>
+      <!-- Sambungan Garis Paving Vertikal Tiap 60px -->
+      <g stroke="#334155" stroke-width="3">
+        <path d="M60,840 L60,880 M120,840 L120,880 M180,840 L180,880 M240,840 L240,880 
+                 M300,840 L300,880 M360,840 L360,880 M420,840 L420,880 M480,840 L480,880 
+                 M540,840 L540,880 M600,840 L600,880 M660,840 L660,880 M720,840 L720,880 
+                 M780,840 L780,880 M840,840 L840,880 M900,840 L900,880 M960,840 L960,880 
+                 M1020,840 L1020,880 M1080,840 L1080,880 M1140,840 L1140,880 M1200,840 L1200,880 
+                 M1260,840 L1260,880 M1320,840 L1320,880 M1380,840 L1380,880 M1440,840 L1440,880 
+                 M1500,840 L1500,880 M1560,840 L1560,880 M1620,840 L1620,880 M1680,840 L1680,880 
+                 M1740,840 L1740,880 M1800,840 L1800,880 M1860,840 L1860,880 M1920,840 L1920,880"/>
+      </g>
+
+      <!-- 7. JALAN ASPAL HITAM KOMPLEK (y: 880 - 1080) -->
+      <rect x="0" y="880" width="1920" height="200" fill="#18181B" stroke="#0F172A" stroke-width="4"/>
+
+      <!-- GARIS PUTIH PUTUS-PUTUS JALAN RAYA (Seamless 320px period) -->
+      <g stroke="#F8FAFC" stroke-width="14" stroke-linecap="round">
+        <line x1="40" y1="975" x2="160" y2="975"/>
+        <line x1="360" y1="975" x2="480" y2="975"/>
+        <line x1="680" y1="975" x2="800" y2="975"/>
+        <line x1="1000" y1="975" x2="1120" y2="975"/>
+        <line x1="1320" y1="975" x2="1440" y2="975"/>
+        <line x1="1640" y1="975" x2="1760" y2="975"/>
+      </g>
+    </svg>

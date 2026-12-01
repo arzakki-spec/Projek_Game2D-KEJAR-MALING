@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+        <g id="cyber-slide">
+          <ellipse cx="40" cy="112" rx="18" ry="4" fill="#22D3EE" opacity="0.5"/>
+          <ellipse cx="75" cy="113" rx="24" ry="4" fill="#0EA5E9" opacity="0.6"/>
+          <g transform="translate(24, 35) rotate(15)">
+            <path d="M28,48 L54,50 L50,72 L26,70 Z" fill="#0EA5E9" stroke="#18181B" stroke-width="2.5"/>
+          </g>
+          <path d="M36,92 L14,98 L4,104" stroke="#18181B" stroke-width="9" stroke-linecap="round"/>
+          <path d="M62,94 L92,102 L108,106" stroke="#18181B" stroke-width="10" stroke-linecap="round"/>
+          <path d="M106,103 L120,107 L118,113 L104,110 Z" fill="#38BDF8" stroke="#18181B" stroke-width="2"/>
+          <g transform="translate(42, 60)">
+            <circle cx="26" cy="18" r="11" fill="#FDBA74" stroke="#18181B" stroke-width="2.5"/>
+            <path d="M14,15 C14,4 37,4 37,15 Z" fill="#0F172A" stroke="#18181B" stroke-width="2"/>
+            <rect x="18" y="13" width="20" height="7" rx="2" fill="#22D3EE" stroke="#18181B" stroke-width="2"/>
+          </g>
+        </g></svg>

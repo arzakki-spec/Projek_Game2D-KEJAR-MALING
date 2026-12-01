@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+      <!-- Ground Shadow -->
+      <ellipse cx="50" cy="90" rx="34" ry="6" fill="#000" opacity="0.4"/>
+
+      <!-- Terracotta / Ceramic Flowerpot -->
+      <polygon points="24,56 76,56 68,88 32,88" fill="#D84315" stroke="#BF360C" stroke-width="2.5"/>
+      <!-- Pot rim -->
+      <rect x="20" y="48" width="60" height="12" rx="3" fill="#E64A19" stroke="#BF360C" stroke-width="2"/>
+      <!-- Decorative flowerpot pattern -->
+      <path d="M30,66 L70,66" stroke="#BF360C" stroke-width="2" stroke-dasharray="4,4"/>
+
+      <!-- Lush Snake Plants (Lidah Mertua) & Flowers -->
+      <g stroke="#1B5E20" stroke-width="1.5">
+        <!-- Tall pointed leaves -->
+        <path d="M50,50 Q48,15 50,4 Q52,15 50,50 Z" fill="#2E7D32"/>
+        <path d="M50,10 L50,45" stroke="#FDD835" stroke-width="1.8"/> <!-- Yellow edge variegation -->
+
+        <path d="M42,50 Q36,25 30,12 Q42,22 46,50 Z" fill="#388E3C"/>
+        <path d="M58,50 Q64,25 70,14 Q58,22 54,50 Z" fill="#388E3C"/>
+
+        <path d="M36,50 Q24,35 18,28 Q30,38 38,50 Z" fill="#4CAF50"/>
+        <path d="M64,50 Q76,35 82,28 Q70,38 62,50 Z" fill="#4CAF50"/>
+      </g>
+
+      <!-- Blooming Red Flowers -->
+      <circle cx="36" cy="36" r="6" fill="#E91E63"/>
+      <circle cx="36" cy="36" r="2.5" fill="#FFEB3B"/>
+
+      <circle cx="64" cy="34" r="6" fill="#E91E63"/>
+      <circle cx="64" cy="34" r="2.5" fill="#FFEB3B"/>
+    </svg>

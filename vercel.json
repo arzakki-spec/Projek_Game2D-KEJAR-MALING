@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/game/tampilan.html",
+      "permanent": false
+    }
+  ]
+}

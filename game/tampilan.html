@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maling Komplek: Kabur dari Hansip</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="board">
+      <!-- DUAL LAYER BACKGROUND UNTUK TRANSISI HALUS (CROSSFADE) -->
+      <div id="bg-layer-1" class="bg-layer"></div>
+      <div id="bg-layer-2" class="bg-layer"></div>
+
+      <!-- HEADER / HUD SAAT BERMAIN -->
+      <div id="header">
+        <div class="hud-left">
+          <div class="hud-box">
+            <div class="hud-label">JARAK KABUR</div>
+            <div class="hud-value"><span id="score">0</span> <small>m</small></div>
+          </div>
+          <div class="hud-box" id="shield-hud" style="display: none;">
+            <div class="hud-label">PERISAI</div>
+            <div class="hud-value text-cyan">🛡️ <span id="shield_count">0</span></div>
+          </div>
+        </div>
+
+        <div id="author-credit">
+          <div class="game-title">MALING KOMPLEK</div>
+          <div class="credit-sub">
+            Created by Septian Eko Prasetyo, S.Pd., M.Eng. | Modified by Dhiyaak Silman Arzakki - 2605090050
+          </div>
+        </div>
+
+        <div class="hud-right">
+          <div class="hud-box">
+            <div class="hud-label">JARAHAN AKSI INI</div>
+            <div class="hud-value text-gold">Rp <span id="loot_val">0</span></div>
+          </div>
+          <div class="hud-box">
+            <div class="hud-label">REKOR TERTINGGI</div>
+            <div class="hud-value text-record"><span id="high_score">0</span> <small>m</small></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KONTROL / PETUNJUK -->
+      <div id="control-hints">
+        <span class="key-badge">SPASI</span> / <span class="key-badge">W</span> / <span class="key-badge">↑</span> Lompat
+        &nbsp;&nbsp;|&nbsp;&nbsp;
+        <span class="key-badge">S</span> / <span class="key-badge">↓</span> Menunduk / Turun Cepat
+      </div>
+
+      <!-- AREA PERMAINAN -->
+      <div id="area">
+        <!-- Pengejar: Pak Hansip Linmas -->
+        <div id="hansip">
+          <div class="hansip-torch-beam"></div>
+        </div>
+
+        <!-- Karakter Utama -->
+        <div id="thief"></div>
+      </div>
+
+      <!-- =====================================================================
+           MARKAS / PRE-GAME LOBBY (PILIH KARAKTER, UPGRADE, PENGATURAN)
+           ===================================================================== -->
+      <div id="lobby-overlay">
+        <div class="lobby-card">
+          <div class="lobby-top">
+            <div>
+              <h1 class="lobby-title">MARKAS MALING</h1>
+              <p class="lobby-sub">Tukarkan hasil jarahan untuk buka karakter & fitur baru!</p>
+            </div>
+            <div class="bank-pill">
+              <span class="bank-label">SALDO BRANKAS</span>
+              <span class="bank-amount">💰 Rp <span id="bank_balance">0</span></span>
+            </div>
+          </div>
+
+          <!-- NAVIGASI TAB -->
+          <div class="lobby-tabs">
+            <button class="tab-btn active" onclick="switchTab('chars', this)">🥷 KARAKTER</button>
+            <button class="tab-btn" onclick="switchTab('upgrades', this)">⚡ UPGRADE FITUR</button>
+            <button class="tab-btn" onclick="switchTab('settings', this)">⚙️ PENGATURAN</button>
+          </div>
+
+          <!-- TAB 1: PILIH & UNLOCK KARAKTER -->
+          <div id="tab-chars" class="tab-panel active">
+            <div id="char-grid" class="card-grid"></div>
+          </div>
+
+          <!-- TAB 2: UPGRADE FITUR -->
+          <div id="tab-upgrades" class="tab-panel">
+            <div id="upgrade-grid" class="card-grid"></div>
+          </div>
+
+          <!-- TAB 3: PENGATURAN LARI -->
+          <div id="tab-settings" class="tab-panel">
+            <div class="settings-list">
+              <div class="setting-item">
+                <div class="setting-info">
+                  <div class="setting-title">🚀 Mode Kecepatan Awal</div>
+                  <div class="setting-desc">Kecepatan tinggi memberi bonus uang jarahan lebih besar!</div>
+                </div>
+                <div class="seg-group" id="speed-mode-group">
+                  <button class="seg-btn" data-val="normal" onclick="setSpeedMode('normal')">Santai (1x)</button>
+                  <button class="seg-btn" data-val="fast" onclick="setSpeedMode('fast')">Ngebut (+25%)</button>
+                  <button class="seg-btn" data-val="extreme" onclick="setSpeedMode('extreme')">Buronan (+50%)</button>
+                </div>
+              </div>
+
+              <div class="setting-item">
+                <div class="setting-info">
+                  <div class="setting-title">🌆 Lokasi Mulai Aksi</div>
+                  <div class="setting-desc">Pilih rute awal pelarianmu (background berganti tiap 300m).</div>
+                </div>
+                <div class="seg-group" id="start-bg-group">
+                  <button class="seg-btn" data-val="0" onclick="setStartBg(0)">Komplek</button>
+                  <button class="seg-btn" data-val="1" onclick="setStartBg(1)">Gang Madura</button>
+                  <button class="seg-btn" data-val="2" onclick="setStartBg(2)">Jalan Kota</button>
+                </div>
+              </div>
+
+              <div class="setting-item">
+                <div class="setting-info">
+                  <div class="setting-title">🔊 Efek Suara & Peluit Hansip</div>
+                  <div class="setting-desc">Aktifkan atau matikan audio game.</div>
+                </div>
+                <div class="seg-group" id="audio-group">
+                  <button class="seg-btn" data-val="on" onclick="setAudioEnabled(true)">AKTIF (ON)</button>
+                  <button class="seg-btn" data-val="off" onclick="setAudioEnabled(false)">BISU (OFF)</button>
+                </div>
+              </div>
+
+              <div class="setting-item">
+                <div class="setting-info">
+                  <div class="setting-title">🔄 Reset Progress Sesi Ini</div>
+                  <div class="setting-desc">Progress otomatis reset saat web ditutup, atau reset manual di sini.</div>
+                </div>
+                <button class="btn-reset" onclick="resetAllProgress()">RESET SEMUA</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- TOMBOL MULAI MAIN -->
+          <div class="lobby-footer">
+            <button id="start-game-btn" onclick="startGameFromLobby()">
+              🏃 MULAI AKSI KABUR! (SPASI / ENTER)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- POP-UP GAME OVER (TERCYIDUKK!) -->
+      <div id="game-over">
+        <div class="busted-banner"></div>
+        <h2>TERCYIDUKK!</h2>
+        <p class="over-subtitle">Kamu tertangkap basah oleh warga & Pak Hansip!</p>
+
+        <div class="result-card">
+          <div class="result-row">
+            <span>Jarak Kabur:</span>
+            <strong><span id="final_score">0</span> m</strong>
+          </div>
+          <div class="result-row">
+            <span>Jarahan Masuk Brankas:</span>
+            <strong class="text-gold">+Rp <span id="final_loot">0</span></strong>
+          </div>
+          <div class="result-row">
+            <span>Total Saldo Brankas:</span>
+            <strong class="text-gold">Rp <span id="final_bank">0</span></strong>
+          </div>
+          <div class="result-row">
+            <span>Rekor Terbaik:</span>
+            <strong class="text-record"><span id="final_high">0</span> m</strong>
+          </div>
+        </div>
+
+        <div class="gameover-actions">
+          <button id="retry-button" onclick="retryGame()">KABUR LAGI! (ENTER)</button>
+          <button id="lobby-button" onclick="openLobbyFromGameOver()">⚙️ MARKAS & TOKO</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js" type="text/javascript"></script>
+  </body>
+</html>

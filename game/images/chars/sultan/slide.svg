@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+        <g id="sultan-slide">
+          <ellipse cx="40" cy="112" rx="18" ry="4" fill="#FACC15" opacity="0.5"/>
+          <g transform="translate(14, 76)">
+            <rect x="0" y="0" width="24" height="18" rx="3" fill="#FACC15" stroke="#18181B" stroke-width="2"/>
+          </g>
+          <g transform="translate(24, 35) rotate(15)">
+            <path d="M28,48 L54,50 L50,72 L26,70 Z" fill="#18181B" stroke="#18181B" stroke-width="2.5"/>
+          </g>
+          <path d="M36,92 L14,98 L4,104" stroke="#18181B" stroke-width="9" stroke-linecap="round"/>
+          <path d="M62,94 L92,102 L108,106" stroke="#18181B" stroke-width="10" stroke-linecap="round"/>
+          <path d="M106,103 L120,107 L118,113 L104,110 Z" fill="#78350F" stroke="#18181B" stroke-width="2"/>
+          <g transform="translate(42, 60)">
+            <circle cx="26" cy="18" r="11" fill="#FDBA74" stroke="#18181B" stroke-width="2.5"/>
+            <path d="M15,13 C15,4 35,4 37,12 Z" fill="#18181B"/>
+            <rect x="18" y="14" width="18" height="6" rx="1.5" fill="#18181B"/>
+          </g>
+        </g></svg>

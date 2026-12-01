@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+        <g id="ninja-caught">
+          <g transform="translate(62, 4)">
+            <polygon points="10,0 12,6 18,7 13,11 15,17 10,13 5,17 7,11 2,7 8,6" fill="#FACC15" stroke="#18181B" stroke-width="1.5"/>
+            <polygon points="32,6 34,11 39,12 35,15 36,20 32,17 28,20 29,15 25,12 30,11" fill="#FACC15" stroke="#18181B" stroke-width="1.5"/>
+          </g>
+          <g transform="translate(20, 20) rotate(-25)">
+            <path d="M44,46 L68,48 L64,78 L42,76 Z" fill="#1E1B4B" stroke="#18181B" stroke-width="3"/>
+            <path d="M44,50 L66,74 M66,50 L44,74" stroke="#DC2626" stroke-width="3.5"/>
+            <path d="M44,48 L26,30 L18,22" stroke="#18181B" stroke-width="8" stroke-linecap="round"/>
+            <path d="M66,50 L84,36 L94,28" stroke="#18181B" stroke-width="8" stroke-linecap="round"/>
+            <path d="M46,76 L34,90 L24,106" stroke="#18181B" stroke-width="11" stroke-linecap="round"/>
+            <path d="M60,78 L78,88 L94,96" stroke="#18181B" stroke-width="11" stroke-linecap="round"/>
+            <circle cx="58" cy="30" r="13" fill="#1E1B4B" stroke="#18181B" stroke-width="3"/>
+            <rect x="48" y="24" width="22" height="9" rx="3" fill="#FDBA74" stroke="#18181B" stroke-width="2"/>
+            <path d="M52,26 L56,30 M56,26 L52,30" stroke="#18181B" stroke-width="2"/>
+            <path d="M63,26 L67,30 M67,26 L63,30" stroke="#18181B" stroke-width="2"/>
+            <rect x="44" y="18" width="28" height="6" rx="2" fill="#DC2626" stroke="#18181B" stroke-width="2"/>
+          </g>
+        </g></svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+      
+        <g id="thief-caught">
+          <!-- Karung Terlempar Buka & Koin Berhamburan -->
+          <g transform="translate(4, 10) rotate(-35)">
+            <ellipse cx="24" cy="28" rx="20" ry="22" fill="#C28448" stroke="#18181B" stroke-width="3"/>
+            <!-- Koin Berterbangan -->
+            <circle cx="14" cy="6" r="5.5" fill="#FACC15" stroke="#18181B" stroke-width="2"/>
+            <circle cx="32" cy="-2" r="5" fill="#FACC15" stroke="#18181B" stroke-width="2"/>
+            <circle cx="46" cy="8" r="4.5" fill="#FACC15" stroke="#18181B" stroke-width="2"/>
+          </g>
+
+          <!-- Bintang-Bintang Pusing Kartun -->
+          <g transform="translate(62, 4)">
+            <polygon points="10,0 12,6 18,7 13,11 15,17 10,13 5,17 7,11 2,7 8,6" fill="#FACC15" stroke="#18181B" stroke-width="1.5"/>
+            <polygon points="32,6 34,11 39,12 35,15 36,20 32,17 28,20 29,15 25,12 30,11" fill="#FACC15" stroke="#18181B" stroke-width="1.5"/>
+          </g>
+
+          <!-- Badan Terjungkal Kebelakang -->
+          <g transform="translate(20, 20) rotate(-25)">
+            <path d="M44,46 L68,48 L64,78 L42,76 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="3"/>
+            <path d="M43,53 L67,55" stroke="#18181B" stroke-width="5"/>
+            <path d="M43,63 L66,65" stroke="#18181B" stroke-width="5"/>
+
+            <!-- Tangan Melambai Panik -->
+            <path d="M44,48 L26,30 L18,22" stroke="#18181B" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="16" cy="20" r="5" fill="#27272A" stroke="#18181B" stroke-width="2"/>
+            <path d="M66,50 L84,36 L94,28" stroke="#18181B" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="96" cy="26" r="5" fill="#27272A" stroke="#18181B" stroke-width="2"/>
+
+            <!-- Kaki Menendang Langit -->
+            <path d="M46,76 L34,90 L24,106" stroke="#18181B" stroke-width="11" stroke-linecap="round"/>
+            <path d="M46,76 L34,90 L24,106" stroke="#27272A" stroke-width="7" stroke-linecap="round"/>
+            <path d="M18,104 L32,106 L30,114 L14,112 Z" fill="#EF4444" stroke="#18181B" stroke-width="2.5"/>
+
+            <path d="M60,78 L78,88 L94,96" stroke="#18181B" stroke-width="11" stroke-linecap="round"/>
+            <path d="M60,78 L78,88 L94,96" stroke="#3F3F46" stroke-width="7" stroke-linecap="round"/>
+            <path d="M92,94 L106,96 L104,104 L90,102 Z" fill="#EF4444" stroke="#18181B" stroke-width="2.5"/>
+
+            <!-- Kepala Kaget & Mata Silang X_X -->
+            <circle cx="58" cy="30" r="13" fill="#FDBA74" stroke="#18181B" stroke-width="3"/>
+            <ellipse cx="60" cy="37" rx="5" ry="4" fill="#7F1D1D" stroke="#18181B" stroke-width="1.5"/>
+            <!-- Kupluk Melorot -->
+            <path d="M44,22 C42,8 68,6 69,21 Z" fill="#18181B"/>
+            <rect x="42" y="18" width="28" height="6" rx="2" fill="#3F3F46" stroke="#18181B" stroke-width="2"/>
+            <!-- Mata Silang X_X Kartun -->
+            <path d="M51,27 L57,33 M57,27 L51,33" stroke="#18181B" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M62,27 L68,33 M68,27 L62,33" stroke="#18181B" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+        </g>
+        
+    </svg>

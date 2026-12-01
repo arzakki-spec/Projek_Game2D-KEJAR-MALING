@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+      
+        <g id="thief-jump">
+          <!-- Karung Terangkat Tinggi -->
+          <g transform="translate(10, 6) rotate(-15)">
+            <ellipse cx="24" cy="28" rx="23" ry="25" fill="#C28448" stroke="#18181B" stroke-width="3"/>
+            <path d="M10,24 Q24,36 38,24" stroke="#8E5323" stroke-width="3" fill="none"/>
+            <path d="M36,10 L46,6 L42,16 Z" fill="#9E612C" stroke="#18181B" stroke-width="2.5"/>
+            <rect x="14" y="22" width="20" height="15" rx="3" fill="#FACC15" stroke="#18181B" stroke-width="2"/>
+            <text x="24" y="34" font-family="'Bungee', Impact, sans-serif" font-weight="900" font-size="12" fill="#18181B" text-anchor="middle">Rp</text>
+          </g>
+
+          <!-- Tangan Kiri Cengkeram Karung -->
+          <path d="M48,42 L36,32" stroke="#18181B" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="34" cy="30" r="5" fill="#27272A" stroke="#18181B" stroke-width="2"/>
+
+          <!-- Kaki Keduanya Ditekuk Tinggi di Udara (Aman Dari Rintangan!) -->
+          <g>
+            <path d="M48,68 L38,76 L52,82" stroke="#18181B" stroke-width="11" stroke-linecap="round"/>
+            <path d="M48,68 L38,76 L52,82" stroke="#27272A" stroke-width="7" stroke-linecap="round"/>
+            <path d="M48,78 L62,80 L60,88 L46,86 Z" fill="#EF4444" stroke="#18181B" stroke-width="2.5"/>
+            <line x1="46" y1="86" x2="60" y2="88" stroke="#FFFFFF" stroke-width="2.5"/>
+          </g>
+          <g>
+            <path d="M58,68 L72,74 L84,70" stroke="#18181B" stroke-width="11" stroke-linecap="round"/>
+            <path d="M58,68 L72,74 L84,70" stroke="#3F3F46" stroke-width="7" stroke-linecap="round"/>
+            <path d="M80,68 L94,72 L90,80 L76,76 Z" fill="#EF4444" stroke="#18181B" stroke-width="2.5"/>
+            <line x1="76" y1="76" x2="90" y2="80" stroke="#FFFFFF" stroke-width="2.5"/>
+          </g>
+
+          <!-- Badan Condong Melayang -->
+          <g>
+            <path d="M46,40 L68,42 L64,72 L44,70 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="3"/>
+            <path d="M45,47 L67,49" stroke="#18181B" stroke-width="5"/>
+            <path d="M45,57 L66,59" stroke="#18181B" stroke-width="5"/>
+            <rect x="43" y="68" width="23" height="6" fill="#713F12" stroke="#18181B" stroke-width="1.5"/>
+            <rect x="51" y="67" width="7" height="8" fill="#FACC15" stroke="#18181B" stroke-width="1.5"/>
+          </g>
+
+          <!-- Tangan Kanan Terbentang Seimbang -->
+          <g>
+            <path d="M62,44 L78,46 L92,38" stroke="#18181B" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="94" cy="36" r="5.5" fill="#27272A" stroke="#18181B" stroke-width="2"/>
+          </g>
+
+          <!-- Kepala Ekspresi Tegang Semangat -->
+          <g>
+            <circle cx="60" cy="24" r="13" fill="#FDBA74" stroke="#18181B" stroke-width="3"/>
+            <!-- Mulut Berteriak -->
+            <ellipse cx="64" cy="30" rx="4" ry="3" fill="#7F1D1D" stroke="#18181B" stroke-width="1.5"/>
+            <path d="M47,20 C45,6 73,4 73,19 Z" fill="#18181B"/>
+            <rect x="45" y="15" width="30" height="7" rx="2" fill="#3F3F46" stroke="#18181B" stroke-width="2"/>
+            <path d="M48,21 Q60,19 72,21 Q73,27 67,27 Q60,25 53,27 Q47,27 48,21 Z" fill="#18181B" stroke="#18181B" stroke-width="1.5"/>
+            <ellipse cx="56" cy="23" rx="3.5" ry="3" fill="#FFFFFF"/>
+            <ellipse cx="66" cy="23" rx="3.5" ry="3" fill="#FFFFFF"/>
+            <circle cx="58" cy="23" r="2" fill="#000000"/>
+            <circle cx="68" cy="23" r="2" fill="#000000"/>
+          </g>
+        </g>
+        
+    </svg>
